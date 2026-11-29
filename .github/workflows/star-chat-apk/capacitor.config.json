@@ -1,0 +1,8 @@
+{
+  "appId": "com.yourcompany.starchat",
+  "appName": "Star Chat",
+  "webDir": "www",
+  "backgroundColor": "#0d0518",
+  "server": { "url": "https://starchat-c83.pages.dev", "cleartext": false, "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
